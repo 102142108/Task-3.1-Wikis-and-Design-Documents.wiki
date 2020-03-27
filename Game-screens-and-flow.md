@@ -1,4 +1,5 @@
 # This image shows the outline of the screen game and flow 
+(miss image will insert later)
 At first, When the user starts the game, it shows -> Show screen title which has (Start button, credit, option and Quit button)-> Players can decide whether they stay or quit the game.
 
 Option function shows volume, control, difficulty settings
