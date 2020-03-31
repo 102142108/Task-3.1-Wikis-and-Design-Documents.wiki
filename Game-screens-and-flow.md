@@ -1,6 +1,5 @@
 # The outline of the screen game and flow 
 
-
 ![](https://drive.google.com/open?id=18NDav-7W6zYRzjl5ZoOGIwZGZ5LqEKcu)
 
 
