@@ -1,5 +1,5 @@
 ### Welcome to the Wiki for Task-3.1-Wikis-and-Design-Documents!
-HOME PAGE INCLUDE TITLE + BRIEF DESCRIPTION
+The Title of our game will be Battleships. We will be creating a modern graphics game based upon the battleships games from the past (retro) with a neon graphics element incorporated.
 ### Team Members:
 _* Jesse G-C,_  
 _* Aaron Petrovski,_  
