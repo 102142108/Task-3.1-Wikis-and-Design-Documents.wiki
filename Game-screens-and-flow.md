@@ -1,7 +1,6 @@
 # The outline of the screen game and flow 
 
-![](https://drive.google.com/open?id=18NDav-7W6zYRzjl5ZoOGIwZGZ5LqEKcu)
-
+![](https://ibb.co/D5vTFD4)
 
 At first, When the user starts the game, it shows -> Show screen title which has (Start button, credit, option and Quit button)-> Players can decide whether they stay or quit the game.
 
