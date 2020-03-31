@@ -8,5 +8,5 @@ The audience for our game will be generally speaking ages 12+, technically speak
 The Visual style for the Battleships game will be a clean graphics retro viewing game. Using different colored neon elements for the different objects within the game scene (Ships, Subs, Scoreboard etc).
   
   
-_Image Example (https://www.neonsignsusa.com/)_
+_Style Example (https://www.neonsignsusa.com/)_
 ![](https://i.pinimg.com/564x/b1/e0/93/b1e0932c205440a9823084895ba8a02f.jpg)
