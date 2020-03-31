@@ -1,4 +1,3 @@
 # The outline of the screen game and flow 
 
-![](https://ibb.co/D5vTFD4)
-
+![Screen game and flow](https://i.ibb.co/XSKMPZX/Screen-Game-Flow1.png)
